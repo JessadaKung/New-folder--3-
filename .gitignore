@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.venv/
+venv/
+env/
+
+*.log
+*.tmp
+*.bak
+
+state/
+**/state/
+**/screenshots/
+**/results/
+
+discord_export/
+bot add fried/
+
+/NewGui.png
+/main.py
+*.code-workspace
+
+.DS_Store
+Thumbs.db
